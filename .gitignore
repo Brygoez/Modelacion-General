@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (no versionar datos grandes/sensibles)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.xlsx
+
+# Modelos y artefactos
+models/
+*.joblib
+*.pkl
+
+# OS / IDE
+.DS_Store
+*.swp
+.vscode/
